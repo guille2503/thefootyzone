@@ -1,9 +1,9 @@
+import { RouterProvider } from "react-router"
+import { appRouter } from "./app.router"
 
 export const ThefootyzoneApp = () => {
   return (
-    <div>
-      <h1>Hola</h1>
-    </div>
+    <RouterProvider router={appRouter}/>
   )
 }
 

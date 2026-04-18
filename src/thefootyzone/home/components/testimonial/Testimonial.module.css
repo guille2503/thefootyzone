@@ -1,0 +1,92 @@
+.section {
+  padding: 100px 20px;
+  background: linear-gradient(to bottom, #0b0f1a, #0f2a1f);
+  color: #fff;
+  text-align: center;
+}
+
+/* TITULO */
+.section h2 {
+  font-size: clamp(28px, 4vw, 42px);
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+/* SUBTITULO */
+.subtitle {
+  color: #94a3b8;
+  margin-bottom: 60px;
+  font-size: 16px;
+}
+
+/* GRID */
+.grid {
+  max-width: 1400px; /* antes 1100px */
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 40px;
+}
+
+/* CARD */
+.card {
+  background: #1e293b;
+  padding: 30px;
+  border-radius: 18px;
+  text-align: left;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+
+
+/* EFECTO HOVER PRO */
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* COMILLAS DECORATIVAS */
+.card::before {
+  content: "“";
+  position: absolute;
+  top: 10px;
+  left: 15px;
+  font-size: 60px;
+  color: rgba(255,255,255,0.05);
+}
+
+/* TEXTO */
+.card p {
+  font-size: 20px; /* antes 14-15 */
+  line-height: 1.8;
+  color: #e2e8f0;
+}
+
+/* USER */
+.user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* IMAGEN */
+.user img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* NOMBRE */
+.user strong {
+  display: block;
+  font-size: 18px;
+}
+
+/* ROL */
+.user span {
+  font-size: 15px;
+  color: #00ff88;
+}

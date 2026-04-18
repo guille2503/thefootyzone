@@ -1,0 +1,9 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.main {
+  flex: 1;
+  background: #f5f8fb;
+}

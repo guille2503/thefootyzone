@@ -1,0 +1,91 @@
+.section {
+  padding: 100px 20px;
+  background: #ffffff;
+  text-align: center;
+}
+
+.header {
+  max-width: 700px;
+  margin: 0 auto 60px;
+}
+
+.header h2 {
+  font-size: clamp(32px, 5vw, 48px);
+  margin-bottom: 10px;
+}
+
+.header p {
+  color: #64748b;
+}
+
+/* GRID */
+.grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+/* CARD NORMAL */
+.card {
+  background: #f1f5f9;
+  padding: 30px;
+  border-radius: 18px;
+  text-align: left;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* CARD DESTACADA */
+.cardHighlight {
+  background: #0f172a;
+  color: #fff;
+  padding: 35px;
+  border-radius: 18px;
+  transform: scale(1.05);
+}
+
+.cardHighlight ul li {
+  color: #e2e8f0;
+}
+
+/* PRICE */
+.price {
+  font-size: 28px;
+  font-weight: bold;
+  display: block;
+  margin: 10px 0;
+}
+
+/* SAVE */
+.save {
+  font-size: 14px;
+  color: #00ff88;
+  margin-bottom: 15px;
+}
+
+/* LIST */
+ul {
+  padding-left: 0;
+  list-style: none;
+}
+
+li {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+/* CTA */
+.cta {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #00ff88;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
