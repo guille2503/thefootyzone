@@ -1,0 +1,130 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+
+  padding: 18px 0;
+
+  background: rgba(11, 15, 26, 0.95);
+  backdrop-filter: blur(10px);
+}
+
+/* CONTAINER */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px; 
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ctaNav {
+  background: #00ff88;
+  color: #000 !important;
+  padding: 10px 22px;
+  border-radius: 30px;
+  font-weight: 600;
+  margin-left: 30px;
+  font-size: 14px;
+}
+
+.ctaNav:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0,255,136,0.3);
+}
+
+/* LOGO */
+.logo {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 32px;
+  letter-spacing: 2px;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* NAV */
+.nav {
+  display: none;
+  flex-direction: column;
+  align-items: center; /* 🔥 centra todo */
+  justify-content: center;
+  gap: 20px; /* 🔥 espacio entre items */
+  
+  position: absolute;
+  top: 70px;
+  left: 0;
+  width: 100%;
+
+  background: #0b0f1a;
+  padding: 30px 0; /* 🔥 más aire */
+}
+
+.nav a {
+  color: rgba(255,255,255,0.8); /* 🔥 no blanco puro */
+  font-size: 15px;
+  font-weight: 500;
+  margin-left: 25px;
+  text-decoration: none;
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+}
+
+.nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background: #00ff88;
+  transition: 0.3s;
+}
+
+
+.nav a:hover::after {
+  width: 100%;
+}
+
+/* OPEN MENU */
+.open {
+  display: flex;
+}
+
+/* HAMBURGER */
+.hamburger {
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background: #fff;
+}
+
+/* DESKTOP */
+@media (min-width: 768px) {
+
+  .hamburger {
+    display: none;
+  }
+
+  .nav {
+    display: flex;
+    position: static;
+    flex-direction: row;
+    width: auto;
+    background: none;
+    padding: 0;
+  }
+
+  .nav a {
+    margin-left: 20px;
+  }
+}
